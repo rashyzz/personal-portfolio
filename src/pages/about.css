@@ -1,21 +1,57 @@
 section.about {
     background-color: rgb(87, 204, 218);
     text-align: center;
-    padding-top: 50px;
-    padding-bottom: 50px;
+    padding: 60px 20px;
+    box-sizing: border-box;
+    width: 100%;
 }
+
 section.about h2 {
-    font-size: 40px;
+    font-size: 36px;
     color: rgb(5, 7, 52);
     margin-bottom: 10px;
 }
+
 section.about hr {
-    width: 100px;
-    margin: 0 auto;
+    width: 80px;
+    height: 3px;
+    background-color: rgb(5, 7, 52);
+    border: none;
+    margin: 0 auto 30px auto;
 }
+
+.about-content {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    text-align: left;
+}
+
 section.about p {
-    padding-left: 20px;
-    padding-right: 20px;
-    margin: 0 auto;
-    line-height: 20px;
+    color: #111;
+    font-size: 17px;
+    line-height: 1.7;
+    margin: 0;
 }
+
+@media (max-width: 768px) {
+    section.about {
+        padding: 40px 15px;
+    }
+
+    section.about h2 {
+        font-size: 28px;
+    }
+
+    .about-content {
+        text-align: center;
+    }
+
+    section.about p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+}
+

@@ -1,5 +1,5 @@
 import './section1.css'
-import me from '../assets/me.png'
+import me2 from '../assets/me2.png'
 
 function Section1(){
     return(
@@ -21,7 +21,7 @@ function Section1(){
                   
             </div>
            
-            <img src={me} alt="me" />
+            <img src={me2} alt="me" />
         </section>
             
         </>

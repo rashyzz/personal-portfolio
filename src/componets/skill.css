@@ -1,30 +1,60 @@
-section.skill{
+section.skill {
     background-color: rgb(39, 88, 88);
-    padding: 50px;
+    padding: 50px 20px;
+    box-sizing: border-box;
+    width: 100%;
 }
-section.skill h2{
-    color: rgb(3, 3, 60);
+
+section.skill h2 {
+    color: #ffffff;
     font-size: 35px;
     text-align: center;
-    margin-left: 35px;
+    margin: 0 0 25px 0;
 }
+
 section.skill ul {
-    margin-top:10px ;
-    text-align: center;
     list-style: none;
-    margin-right: 30px;
-    width: 400px;
+    padding: 0;
     margin: 0 auto;
+    max-width: 700px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    box-sizing: border-box;
 }
-section.skill ul li{
+
+section.skill ul li {
     background-color: brown;
-    margin-top: 5px;
-    border-radius: 10px;
-    height: 30px;
-    padding: 10px;
-    padding-bottom: 5px;
+    border-radius: 20px;
+    padding: 10px 22px;
     color: white;
+    font-weight: 500;
+    font-size: 16px;
+    cursor: default;
+    transition: background-color 0.2s ease, transform 0.2s ease;
 }
+
 section.skill ul li:hover {
     background-color: aqua;
+    color: #000;
+    transform: translateY(-2px);
 }
+
+@media (max-width: 600px) {
+    section.skill {
+        padding: 35px 15px;
+    }
+
+    section.skill h2 {
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    section.skill ul li {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+}
+

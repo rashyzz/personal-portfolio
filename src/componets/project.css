@@ -1,29 +1,71 @@
 section.prjct {
     background-color: rgba(75, 142, 139, 0.795);
-    padding: 50px;
+    padding: 50px 20px;
     text-align: center;
+    box-sizing: border-box;
+    width: 100%;
 }
+
 .prjct h2 {
     color: rgb(40, 40, 233);
-    font-size: 30px;
+    font-size: 32px;
+    margin-bottom: 10px;
 }
-.prjct h3{
+
+.prjct h3 {
     color: rgb(82, 27, 111);
     margin-top: 10px;
+    font-size: 22px;
 }
-.prjct p{
-    padding: 30px;
+
+.prjct p {
+    padding: 24px;
     background-color: rgb(173, 182, 47);
-    width: 250px;
-    border-radius: 10px;
-    margin: 0 auto;
-    margin-top: 10px;
-    line-height: 20px;
+    max-width: 550px;
+    width: 100%;
+    border-radius: 12px;
+    margin: 20px auto;
+    line-height: 1.6;
+    color: #111;
+    font-weight: 500;
+    box-sizing: border-box;
 }
-.prjct button{
+
+.prjct button {
     margin-top: 10px;
-    height: 50px;
-    width: 150px;
+    padding: 12px 28px;
+    height: auto;
+    min-width: 150px;
     background-color: rgb(233, 83, 14);
     color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
 }
+
+.prjct button:hover {
+    background-color: #ff6b35;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+    section.prjct {
+        padding: 35px 15px;
+    }
+
+    .prjct h2 {
+        font-size: 26px;
+    }
+
+    .prjct h3 {
+        font-size: 18px;
+    }
+
+    .prjct p {
+        padding: 18px;
+        font-size: 15px;
+    }
+}
