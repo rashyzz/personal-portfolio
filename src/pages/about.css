@@ -1,0 +1,21 @@
+section.about {
+    background-color: rgb(87, 204, 218);
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+section.about h2 {
+    font-size: 40px;
+    color: rgb(5, 7, 52);
+    margin-bottom: 10px;
+}
+section.about hr {
+    width: 100px;
+    margin: 0 auto;
+}
+section.about p {
+    padding-left: 20px;
+    padding-right: 20px;
+    margin: 0 auto;
+    line-height: 20px;
+}

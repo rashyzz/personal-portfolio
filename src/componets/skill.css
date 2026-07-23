@@ -1,0 +1,30 @@
+section.skill{
+    background-color: rgb(39, 88, 88);
+    padding: 50px;
+}
+section.skill h2{
+    color: rgb(3, 3, 60);
+    font-size: 35px;
+    text-align: center;
+    margin-left: 35px;
+}
+section.skill ul {
+    margin-top:10px ;
+    text-align: center;
+    list-style: none;
+    margin-right: 30px;
+    width: 400px;
+    margin: 0 auto;
+}
+section.skill ul li{
+    background-color: brown;
+    margin-top: 5px;
+    border-radius: 10px;
+    height: 30px;
+    padding: 10px;
+    padding-bottom: 5px;
+    color: white;
+}
+section.skill ul li:hover {
+    background-color: aqua;
+}

@@ -1,0 +1,29 @@
+section.prjct {
+    background-color: rgba(75, 142, 139, 0.795);
+    padding: 50px;
+    text-align: center;
+}
+.prjct h2 {
+    color: rgb(40, 40, 233);
+    font-size: 30px;
+}
+.prjct h3{
+    color: rgb(82, 27, 111);
+    margin-top: 10px;
+}
+.prjct p{
+    padding: 30px;
+    background-color: rgb(173, 182, 47);
+    width: 250px;
+    border-radius: 10px;
+    margin: 0 auto;
+    margin-top: 10px;
+    line-height: 20px;
+}
+.prjct button{
+    margin-top: 10px;
+    height: 50px;
+    width: 150px;
+    background-color: rgb(233, 83, 14);
+    color: white;
+}
