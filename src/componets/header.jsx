@@ -1,48 +1,49 @@
-import { useState } from 'react'
-import './header.css'
+import "./header.css";
+import { useState } from "react";
+import { FaBars, FaTimes } from "react-icons/fa";
 
 function Header() {
-    const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
 
-    const toggleMenu = () => {
-        setIsMenuOpen(!isMenuOpen);
-    };
+  return (
+    <header className="header">
 
-    const closeMenu = () => {
-        setIsMenuOpen(false);
-    };
+      <div className="logo">
+        Rashid<span>.</span>
+      </div>
 
-    return (
-        <header>
-            <div className="left">
-                <h1 className="logo">PROFILE</h1>
-            </div>
+      <div
+        className="menu-icon"
+        onClick={() => setMenuOpen(!menuOpen)}
+      >
+        {menuOpen ? <FaTimes /> : <FaBars />}
+      </div>
 
-            <button className="menu-toggle" onClick={toggleMenu} aria-label="Toggle navigation menu">
-                <span className={`hamburger ${isMenuOpen ? 'open' : ''}`}></span>
-            </button>
+      <nav className={menuOpen ? "navbar active" : "navbar"}>
 
-            <ul className={`nav-link ${isMenuOpen ? 'active' : ''}`}>
-                <li>
-                    <a href="/" onClick={closeMenu}>Home</a>        
-                </li>
-                <li>
-                    <a href="#about" onClick={closeMenu}>About</a>
-                </li>
-                <li>
-                    <a href="#skill" onClick={closeMenu}>Skills</a>
-                </li>
-                <li>
-                    <a href="#footer" onClick={closeMenu}>Contact</a>
-                </li>
-                <li className="resume-btn-item">
-                    <a href="/Muhammad_Rashid_Resume ATS-friendly DOCX conversion request-2.pdf" download onClick={closeMenu}>
-                        <button className="resume-btn">Download Resume</button>
-                    </a>
-                </li>
-            </ul>
-        </header>
-    )
+        <a href="#home" onClick={() => setMenuOpen(false)}>Home</a>
+
+        <a href="#about" onClick={() => setMenuOpen(false)}>About</a>
+
+        <a href="#skills" onClick={() => setMenuOpen(false)}>Skills</a>
+
+        <a href="#projects" onClick={() => setMenuOpen(false)}>Projects</a>
+
+        <a href="#contact" onClick={() => setMenuOpen(false)}>Contact</a>
+
+        <a
+          href="/Muhammad_Rashid_Resume.pdf"
+          download
+          className="resume-btn"
+          onClick={() => setMenuOpen(false)}
+        >
+          Download CV
+        </a>
+
+      </nav>
+
+    </header>
+  );
 }
 
-export default Header
+export default Header;

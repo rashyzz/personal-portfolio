@@ -1,60 +1,77 @@
-section.skill {
-    background-color: rgb(39, 88, 88);
-    padding: 50px 20px;
-    box-sizing: border-box;
-    width: 100%;
+.skills{
+    width:100%;
+    min-height:100vh;
+    background:#0b1120;
+    padding:90px 8%;
+    text-align:center;
+    box-sizing:border-box;
 }
 
-section.skill h2 {
-    color: #ffffff;
-    font-size: 35px;
-    text-align: center;
-    margin: 0 0 25px 0;
+.skills h2{
+    color:#00f5d4;
+    font-size:45px;
+    margin-bottom:10px;
 }
 
-section.skill ul {
-    list-style: none;
-    padding: 0;
-    margin: 0 auto;
-    max-width: 700px;
-    width: 100%;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 12px;
-    box-sizing: border-box;
+.subtitle{
+    color:#cbd5e1;
+    font-size:18px;
+    margin-bottom:50px;
 }
 
-section.skill ul li {
-    background-color: brown;
-    border-radius: 20px;
-    padding: 10px 22px;
-    color: white;
-    font-weight: 500;
-    font-size: 16px;
-    cursor: default;
-    transition: background-color 0.2s ease, transform 0.2s ease;
+.skills-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
 }
 
-section.skill ul li:hover {
-    background-color: aqua;
-    color: #000;
-    transform: translateY(-2px);
+.skill-card{
+    background:#111827;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:18px;
+    padding:35px 20px;
+    transition:.35s;
+    cursor:pointer;
 }
 
-@media (max-width: 600px) {
-    section.skill {
-        padding: 35px 15px;
+.skill-card:hover{
+    transform:translateY(-10px);
+    border-color:#00f5d4;
+    box-shadow:0 0 25px rgba(0,245,212,.35);
+}
+
+.icon{
+    font-size:60px;
+    color:#00f5d4;
+    margin-bottom:20px;
+}
+
+.skill-card h3{
+    color:white;
+    font-size:22px;
+    margin:0;
+}
+
+@media(max-width:768px){
+
+    .skills{
+        padding:70px 20px;
     }
 
-    section.skill h2 {
-        font-size: 28px;
-        margin-bottom: 20px;
+    .skills h2{
+        font-size:36px;
     }
 
-    section.skill ul li {
-        padding: 8px 16px;
-        font-size: 14px;
+    .subtitle{
+        font-size:16px;
     }
+
+    .icon{
+        font-size:50px;
+    }
+
+    .skill-card h3{
+        font-size:18px;
+    }
+
 }
-

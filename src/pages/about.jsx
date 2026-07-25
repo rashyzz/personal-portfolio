@@ -1,28 +1,60 @@
-import "./about.css"
+import "./about.css";
+import me2 from "../assets/me2.png";
 
-function About(){
-    return(
-        <>
-            <section id="about" className="about">
-                <h2>About Me</h2>
-                <hr />
-                <div className="about-content">
-                    <p>
-                        Hello! I'm Muhammad Rashid, a BCA graduate from Wayanad, Kerala, with a strong passion for web development and modern technologies. I am currently learning Full Stack Python Django development and continuously improving my skills by building real-world projects and exploring new technologies. I enjoy creating responsive, user-friendly, and visually appealing websites that provide a smooth and engaging experience for users.
-                    </p>
-                    <p>
-                        My technical skills include HTML, CSS, JavaScript, React, Python, Django, and MySQL. I have a solid understanding of both frontend and backend development, allowing me to build complete web applications from designing attractive user interfaces to developing secure and efficient server-side functionality.
-                    </p>
-                    <p>
-                        One of my major projects is an Online Turf and Pool Booking Platform, a full-stack web application developed using Python, Django, MySQL, HTML, CSS, JavaScript, and React. This project allows users to book sports turf and swimming pool slots online through an easy-to-use interface.
-                    </p>
-                    <p>
-                        I believe that continuous learning is the key to becoming a successful software developer. Every day, I dedicate time to improving my programming knowledge, practicing coding, and working on personal projects that challenge me to think creatively and solve real-world problems.
-                    </p>
-                </div>
-            </section>
-        </>
-    )
+function About() {
+  return (
+    <section className="about" id="about">
+
+      <div className="about-image">
+        <img src={me2} alt="Muhammad Rashid" />
+      </div>
+
+      <div className="about-content">
+
+        <h2>About Me</h2>
+
+        <h3>Python Full Stack Developer</h3>
+
+        <p>
+          I'm Muhammad Rashid, a BCA graduate from Wayanad, Kerala.
+          I'm passionate about building modern, responsive web applications
+          using React, Python, Django, and MySQL.
+        </p>
+
+        <p>
+          I enjoy learning new technologies and creating projects that solve
+          real-world problems. My goal is to grow as a Full Stack Developer
+          and build efficient, user-friendly web applications.
+        </p>
+
+        <div className="about-info">
+
+          <div>
+            <span>Name</span>
+            <p>Muhammad Rashid</p>
+          </div>
+
+          <div>
+            <span>Education</span>
+            <p>BCA Graduate</p>
+          </div>
+
+          <div>
+            <span>Location</span>
+            <p>Wayanad, Kerala</p>
+          </div>
+
+          <div>
+            <span>Email</span>
+            <p>rashid730617@gmail.com</p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+  );
 }
 
-export default About
+export default About;

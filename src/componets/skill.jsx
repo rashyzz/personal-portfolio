@@ -1,25 +1,80 @@
-import './skill.css'
+import "./skill.css";
 
-function Skill(){
-    return (
-        <>
-            <section id='skill' className='skill'>
+import {
+  FaHtml5,
+  FaCss3Alt,
+  FaReact,
+  FaBootstrap,
+  FaPython,
+  FaGitAlt,
+} from "react-icons/fa";
 
-            <h2>Skills</h2>
+import {
+  SiDjango,
+  SiMysql,
+  SiJavascript,
+} from "react-icons/si";
 
-                <ul>
-                    <li>Python</li>
-                    <li>React</li>
-                    <li>Django</li>
-                    <li>JavaScript</li>
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>MySQL</li>
-                </ul>
+function Skills() {
+  return (
+    <section className="skills" id="skills">
 
-            </section>
-        </>
-    )
+      <h2>My Skills</h2>
+      <p className="subtitle">
+        Technologies I use to build modern web applications
+      </p>
+
+      <div className="skills-container">
+
+        <div className="skill-card">
+          <FaHtml5 className="icon" />
+          <h3>HTML5</h3>
+        </div>
+
+        <div className="skill-card">
+          <FaCss3Alt className="icon" />
+          <h3>CSS3</h3>
+        </div>
+
+        <div className="skill-card">
+          <SiJavascript className="icon" />
+          <h3>JavaScript</h3>
+        </div>
+
+        <div className="skill-card">
+          <FaBootstrap className="icon" />
+          <h3>Bootstrap</h3>
+        </div>
+
+        <div className="skill-card">
+          <FaReact className="icon" />
+          <h3>React</h3>
+        </div>
+
+        <div className="skill-card">
+          <FaPython className="icon" />
+          <h3>Python</h3>
+        </div>
+
+        <div className="skill-card">
+          <SiDjango className="icon" />
+          <h3>Django</h3>
+        </div>
+
+        <div className="skill-card">
+          <SiMysql className="icon" />
+          <h3>MySQL</h3>
+        </div>
+
+        <div className="skill-card">
+          <FaGitAlt className="icon" />
+          <h3>Git</h3>
+        </div>
+
+      </div>
+
+    </section>
+  );
 }
 
-export default Skill
+export default Skills;
